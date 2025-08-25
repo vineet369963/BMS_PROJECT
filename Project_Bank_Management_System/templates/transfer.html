@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <div class="card">
+        <h2>🔄 Transfer Funds</h2>
+        <form method="post">
+            <input type="text" name="to_user" placeholder="Receiver Username" required>
+            <input type="number" name="amount" placeholder="Enter Amount" min="1" required>
+            <button type="submit">Transfer</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

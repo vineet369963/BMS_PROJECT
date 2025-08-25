@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <div class="dashboard">
+        <div class="box">
+            <h3>💰 Balance</h3>
+            <p>₹ {{ balance }}</p>
+        </div>
+        <div class="box">
+            <h3>📥 Deposit</h3>
+            <a href="/deposit"><button>Deposit Money</button></a>
+        </div>
+        <div class="box">
+            <h3>📤 Withdraw</h3>
+            <a href="/withdraw"><button>Withdraw Money</button></a>
+        </div>
+        <div class="box">
+            <h3>🔄 Transfer</h3>
+            <a href="/transfer"><button>Transfer Funds</button></a>
+        </div>
+        <div class="box">
+            <h3>📜 Statement</h3>
+            <a href="/statement"><button>View Statement</button></a>
+        </div>
+    </div>
+</div>
+{% endblock %}

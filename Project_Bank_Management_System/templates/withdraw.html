@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <div class="card">
+        <h2>📤 Withdraw Money</h2>
+        <form method="post">
+            <input type="number" name="amount" placeholder="Enter Amount" min="1" required>
+            <button type="submit">Withdraw</button>
+        </form>
+    </div>
+</div>
+{% endblock %}
